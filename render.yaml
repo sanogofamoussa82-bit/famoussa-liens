@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: famoussa-liens
+    name: fm-sng
     runtime: static
     buildCommand: echo "Site statique, rien a construire"
     staticPublishPath: .
