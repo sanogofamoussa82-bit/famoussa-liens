@@ -2,6 +2,5 @@ services:
   - type: web
     name: famoussa-liens
     runtime: static
-    plan: free
     buildCommand: echo "Site statique, rien a construire"
     staticPublishPath: .
